@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Models and outputs
+models/
+*.joblib
+classification_report.csv
+confusion_matrix.png
+
+# VS Code
+.vscode/
